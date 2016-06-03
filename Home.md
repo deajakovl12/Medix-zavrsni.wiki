@@ -1,0 +1,1 @@
+U nastavku se nalaze slike onoga što je do sada implementirano u aplikaciji
