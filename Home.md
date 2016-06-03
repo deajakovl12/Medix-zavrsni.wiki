@@ -91,4 +91,5 @@ U nastavku se nalaze slike onoga što je do sada implementirano u
 <figcaption>Slika 15. Material drawer od pacijenta</figcaption> 
 </figure> 
 
-<p>To je za sada sve što je implementirano u aplikaciji</p>
+<p>To je za sada sve što je implementirano u aplikaciji</p><br>
+<p>Aplikacija koristi HelioHost, odnosno phpmyadmin, gdje mi se nalazi baza podataka koju koristi aplikacija</p>
