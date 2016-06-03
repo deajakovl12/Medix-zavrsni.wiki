@@ -16,3 +16,9 @@ U nastavku se nalaze slike onoga što je do sada implementirano u
 <figure>
         <img src="http://image.prntscr.com/image/e7ea9b4bca104c17a4bf6603e700010d.png" width="300" height="500" alt="Početni doktora nakon prijave">
 </figure> 
+<figure>
+        <img src="http://image.prntscr.com/image/e7ea9b4bca104c17a4bf6603e700010d.png" width="300" height="500" alt="Početni doktora nakon prijave">
+</figure> 
+<figure>
+        <img src="http://image.prntscr.com/image/e7ea9b4bca104c17a4bf6603e700010d.png" width="300" height="500" alt="Početni doktora nakon prijave">
+</figure> 
