@@ -16,9 +16,36 @@ U nastavku se nalaze slike onoga što je do sada implementirano u
 <figure>
         <img src="http://image.prntscr.com/image/e7ea9b4bca104c17a4bf6603e700010d.png" width="300" height="500" alt="Početni doktora nakon prijave">
 </figure> 
+
+
+
 <figure>
-        <img src="http://image.prntscr.com/image/e7ea9b4bca104c17a4bf6603e700010d.png" width="300" height="500" alt="Početni doktora nakon prijave">
+        <img src="http://image.prntscr.com/image/ef948297545f4a328c43a0ae50c55279.png" width="300" height="500" alt="ToolBar MaterialDesign">
 </figure> 
 <figure>
-        <img src="http://image.prntscr.com/image/e7ea9b4bca104c17a4bf6603e700010d.png" width="300" height="500" alt="Početni doktora nakon prijave">
+        <img src="http://image.prntscr.com/image/b1a93697b80f4654a7394fc7e410851d.png" width="300" height="500" alt="Popis lijekova u bazi">
+</figure> 
+<figure>
+        <img src="http://image.prntscr.com/image/edf77ded3b5f4369836772b2fdcddb2a.png" width="300" height="500" alt="Popis pacijenata doktora">
+</figure> 
+<figure>
+        <img src="http://image.prntscr.com/image/fd32b24f2ecf426ba57bd8b112e659f1.png" width="300" height="500" alt="Dodavanje novog pacijenta">
+</figure> 
+<figure>
+        <img src="http://image.prntscr.com/image/9995315b8cff4fee9dd9033416473d86.png" width="300" height="500" alt="Osnovni detalji o pacijentu">
+</figure> 
+<figure>
+        <img src="http://image.prntscr.com/image/051535b26f764ed4bd48790dcabe39a6.png" width="300" height="500" alt="Medicinski podaci o pacijentu">
+</figure> 
+<figure>
+        <img src="http://image.prntscr.com/image/7a9fc0c4bc604767aab481b3f60a1390.png" width="300" height="500" alt="Uredivanje medicinskih podataka">
+</figure> 
+<figure>
+        <img src="http://image.prntscr.com/image/3d731af8a2ea4581a4685e49d695328a.png" width="300" height="500" alt="Lijekove koje koristi odabrani pacijent">
+</figure> 
+<figure>
+        <img src="http://image.prntscr.com/image/b35875f0adc44b19a614c3ab89c6bcf3.png" width="300" height="500" alt="Početni zaslon pacijenta">
+</figure> 
+<figure>
+        <img src="http://image.prntscr.com/image/0727e309139b4e32a41ff0e8dfcd3afc.png" width="300" height="500" alt="Toolbar Material design pacijenta">
 </figure> 
